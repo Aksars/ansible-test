@@ -1,0 +1,7 @@
+---
+- name: Тестируем роль few_files
+  hosts: virtual_test
+  become: yes  # нужны права для записи в /root
+  
+  roles:
+    - few_files

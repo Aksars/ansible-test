@@ -1,0 +1,24 @@
+---
+- name: Скопировать первый файл
+  ansible.builtin.copy:
+    src: file1.txt
+    dest: /root/file1.txt
+    mode: '0644'
+
+- name: Скопировать второй файл
+  ansible.builtin.copy:
+    src: file2.txt
+    dest: /root/file2.txt
+    mode: '0644'
+
+- name: Скопировать третий файл
+  ansible.builtin.copy:
+    src: file3.txt
+    dest: /root/file3.txt
+    mode: '0644'
+
+- name: Создать файл с содержимым из ничего
+  ansible.builtin.copy:
+    content: "Это текст прямо в плейбуке"
+    dest: /root/file4.txt
+    mode: '0644'

@@ -1,0 +1,14 @@
+---
+- name: Создаем файл на виртуалке
+  hosts: virtual_test
+  become: no  # не нужны root-права для создания файла в домашней папке
+  
+  tasks:
+    - name: Создать файл с фиксированным текстом
+      ansible.builtin.copy:
+        content: |
+          hello_world
+        dest: /root/hello.txt
+        mode: '0644'
+
+        
